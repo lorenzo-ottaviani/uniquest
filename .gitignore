@@ -98,7 +98,13 @@ InitTestScene*.unity*
 # Auto-generated scenes by play mode tests
 /[Aa]ssets/[Ii]nit[Tt]est[Ss]cene*.unity*
 
+# Ignore JetBrains IDE (Rider, IntelliJ, etc.) project settings
+/.idea/
+
 # Plastic SCM (Unity Version Control) workspace metadata directory.
 # Equivalent to .git/ for Plastic SCM. Safe to ignore if using Git.
 # Automatically added by Unity when Unity Version Control is enabled.
 /.plastic/
+
+# Plastic SCM ignore file (not needed when using Git)
+/ignore.conf
