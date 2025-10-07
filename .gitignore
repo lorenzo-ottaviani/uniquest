@@ -97,3 +97,8 @@ InitTestScene*.unity*
 
 # Auto-generated scenes by play mode tests
 /[Aa]ssets/[Ii]nit[Tt]est[Ss]cene*.unity*
+
+# Plastic SCM (Unity Version Control) workspace metadata directory.
+# Equivalent to .git/ for Plastic SCM. Safe to ignore if using Git.
+# Automatically added by Unity when Unity Version Control is enabled.
+/.plastic/
